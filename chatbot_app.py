@@ -117,13 +117,15 @@ def serve_frontend():
     # Get the vLLM backend URL
     vllm_url = serve_vllm.get_web_url()
     print(f"vLLM backend URL: {vllm_url}")
+    print(f"Model name: {MODEL_NAME}")
 
-    # Set the environment variable for the frontend
+    # Set environment variables for the frontend
     os.environ["VLLM_API_URL"] = vllm_url
+    os.environ["VLLM_MODEL_NAME"] = MODEL_NAME
 
-    # Start Next.js server
+    # Start Next.js server with both environment variables
     subprocess.Popen(
-        f"VLLM_API_URL={vllm_url} npm start -- -p {FRONTEND_PORT}",
+        f"VLLM_API_URL={vllm_url} VLLM_MODEL_NAME={MODEL_NAME} npm start -- -p {FRONTEND_PORT}",
         shell=True,
         cwd="/app",
     )

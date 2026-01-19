@@ -18,9 +18,16 @@ import modal
 
 app = modal.App("example-grpo-testing")
 
-# Configuration
-VLLM_ENDPOINT = "https://tbellbox1--example-grpo-chatbot-serve-vllm.modal.run"
-MODEL_NAME = "checkpoint-5"
+# Configuration - V2 model with granular rewards
+# After training completes, deploy the model with: modal deploy grpo_trl_v2.py
+# Then the endpoint will be available at the URL below
+VLLM_ENDPOINT_V1 = "https://tbellbox1--example-grpo-chatbot-serve-vllm.modal.run"
+VLLM_ENDPOINT_V2 = "https://tbellbox1--example-grpo-trl-v2-serve.modal.run"
+VLLM_ENDPOINT = VLLM_ENDPOINT_V2  # Default to V2
+
+# Model name matches the checkpoint directory (e.g., checkpoint-10, checkpoint-100)
+# Use the latest checkpoint after training completes
+MODEL_NAME = "checkpoint-100"  # Will be checkpoint-100 after 100 steps with save_steps=10
 NUM_SAMPLES = 200
 TIMEOUT_PER_TEST = 5  # seconds per test case execution
 
@@ -138,7 +145,7 @@ def execute_test_case(code: str, test_case: str, timeout: int = TIMEOUT_PER_TEST
         return False, f"{type(e).__name__}: {e}"
 
 
-def call_vllm_endpoint(instruction: str, entry_point: str, endpoint: str) -> str:
+def call_vllm_endpoint(instruction: str, entry_point: str, endpoint: str, model_name: str) -> str:
     """Call the vLLM endpoint to generate code."""
     import requests
 
@@ -155,7 +162,7 @@ Requirements:
 def {entry_point}"""
 
     payload = {
-        "model": MODEL_NAME,
+        "model": model_name,
         "messages": [
             {"role": "system", "content": "You are a helpful coding assistant. Write clean, correct Python code."},
             {"role": "user", "content": prompt}
@@ -185,7 +192,7 @@ def {entry_point}"""
     return content
 
 
-def evaluate_sample(sample: dict, sample_id: int, endpoint: str) -> TestResult:
+def evaluate_sample(sample: dict, sample_id: int, endpoint: str, model_name: str) -> TestResult:
     """Evaluate a single sample from the dataset."""
     instruction = sample["instruction"]
     entry_point = sample["entry_point"]
@@ -194,7 +201,7 @@ def evaluate_sample(sample: dict, sample_id: int, endpoint: str) -> TestResult:
 
     # Generate code
     try:
-        response = call_vllm_endpoint(instruction, entry_point, endpoint)
+        response = call_vllm_endpoint(instruction, entry_point, endpoint, model_name)
         generated_code = extract_code(response)
     except Exception as e:
         return TestResult(
@@ -233,11 +240,26 @@ def evaluate_sample(sample: dict, sample_id: int, endpoint: str) -> TestResult:
     )
 
 
+@app.function(image=test_image, timeout=600)
+def evaluate_single_sample(sample_data: tuple) -> dict:
+    """Evaluate a single sample - runs in parallel on Modal."""
+    sample, sample_id, endpoint, model_name = sample_data
+    result = evaluate_sample(sample, sample_id, endpoint, model_name)
+    return {
+        "sample_id": result.sample_id,
+        "entry_point": result.entry_point,
+        "passed": result.passed_tests,
+        "total": result.total_tests,
+        "pass_rate": result.pass_rate,
+        "error": result.error,
+        "generated_code": result.generated_code[:500] if result.generated_code else "",
+    }
+
+
 @app.function(image=test_image, timeout=7200)
-def run_evaluation(num_samples: int = NUM_SAMPLES, endpoint: str = VLLM_ENDPOINT) -> dict:
-    """Run the full evaluation on the dataset."""
+def run_evaluation(num_samples: int = NUM_SAMPLES, endpoint: str = VLLM_ENDPOINT, model_name: str = MODEL_NAME) -> dict:
+    """Run the full evaluation on the dataset with parallel processing."""
     from datasets import load_dataset
-    from tqdm import tqdm
 
     print(f"Loading dataset: OpenCoder-LLM/opc-sft-stage2 (educational_instruct)")
     dataset = load_dataset(
@@ -250,78 +272,82 @@ def run_evaluation(num_samples: int = NUM_SAMPLES, endpoint: str = VLLM_ENDPOINT
     if num_samples < len(dataset):
         dataset = dataset.shuffle(seed=42).select(range(num_samples))
 
-    print(f"Evaluating {len(dataset)} samples...")
+    print(f"Evaluating {len(dataset)} samples in PARALLEL...")
     print(f"Using endpoint: {endpoint}")
-    print(f"Model: {MODEL_NAME}")
+    print(f"Model: {model_name}")
     print("-" * 60)
 
-    results = EvaluationResults()
-    results.total_samples = len(dataset)
+    # Prepare data for parallel processing
+    sample_data = [(dict(sample), i, endpoint, model_name) for i, sample in enumerate(dataset)]
 
-    # Process samples
-    for i, sample in enumerate(tqdm(dataset, desc="Evaluating")):
-        result = evaluate_sample(sample, i, endpoint)
-        results.results.append(result)
+    # Process in parallel using Modal's starmap
+    sample_results = list(evaluate_single_sample.map(sample_data))
 
-        if result.error is None or "Generation error" not in (result.error or ""):
-            results.successful_generations += 1
+    # Aggregate results
+    total_samples = len(sample_results)
+    successful_generations = sum(1 for r in sample_results if r["error"] is None or "Generation error" not in (r["error"] or ""))
+    total_tests = sum(r["total"] for r in sample_results)
+    passed_tests = sum(r["passed"] for r in sample_results)
+    pass_at_1 = sum(1 for r in sample_results if r["passed"] == r["total"] and r["total"] > 0) / total_samples if total_samples > 0 else 0
 
-        results.total_tests += result.total_tests
-        results.passed_tests += result.passed_tests
-
-        # Print progress every 20 samples
-        if (i + 1) % 20 == 0:
-            print(f"\nProgress: {i+1}/{len(dataset)}")
-            print(f"  Pass@1: {results.pass_at_1:.1%}")
-            print(f"  Test pass rate: {results.test_pass_rate:.1%}")
+    print(f"\nCompleted {total_samples} samples")
+    print(f"Pass@1: {pass_at_1:.1%}")
+    print(f"Test pass rate: {passed_tests}/{total_tests} ({passed_tests/total_tests:.1%})" if total_tests > 0 else "No tests")
 
     return {
-        "total_samples": results.total_samples,
-        "successful_generations": results.successful_generations,
-        "generation_rate": results.generation_rate,
-        "pass_at_1": results.pass_at_1,
-        "total_tests": results.total_tests,
-        "passed_tests": results.passed_tests,
-        "test_pass_rate": results.test_pass_rate,
-        "sample_results": [
-            {
-                "sample_id": r.sample_id,
-                "entry_point": r.entry_point,
-                "passed": r.passed_tests,
-                "total": r.total_tests,
-                "pass_rate": r.pass_rate,
-                "error": r.error
-            }
-            for r in results.results
-        ]
+        "total_samples": total_samples,
+        "successful_generations": successful_generations,
+        "generation_rate": successful_generations / total_samples if total_samples > 0 else 0,
+        "pass_at_1": pass_at_1,
+        "total_tests": total_tests,
+        "passed_tests": passed_tests,
+        "test_pass_rate": passed_tests / total_tests if total_tests > 0 else 0,
+        "sample_results": sample_results,
     }
 
 
 @app.local_entrypoint()
 def main(
     num_samples: int = NUM_SAMPLES,
-    endpoint: str = VLLM_ENDPOINT,
-    output_file: str = "evaluation_results.json"
+    endpoint: str = "",
+    model_name: str = "",
+    output_file: str = "evaluation_results.json",
+    use_v1: bool = False,
 ):
     """Run code generation accuracy evaluation.
 
     Args:
         num_samples: Number of samples to evaluate (default: 200)
-        endpoint: vLLM endpoint URL
+        endpoint: vLLM endpoint URL (overrides use_v1 flag)
+        model_name: Model/checkpoint name to use
         output_file: Path to save results JSON
+        use_v1: If True, use V1 endpoint instead of V2
     """
+    # Set defaults based on v1/v2 flag
+    if use_v1:
+        if not endpoint:
+            endpoint = VLLM_ENDPOINT_V1
+        if not model_name:
+            model_name = "checkpoint-5"
+    else:
+        if not endpoint:
+            endpoint = VLLM_ENDPOINT_V2
+        if not model_name:
+            model_name = MODEL_NAME
+
     print("=" * 60)
     print("Code Generation Accuracy Evaluation")
     print("=" * 60)
     print(f"Dataset: OpenCoder-LLM/opc-sft-stage2 (educational_instruct)")
     print(f"Samples: {num_samples}")
     print(f"Endpoint: {endpoint}")
+    print(f"Model: {model_name}")
     print("=" * 60)
 
     start_time = time.time()
 
     # Run evaluation
-    results = run_evaluation.remote(num_samples=num_samples, endpoint=endpoint)
+    results = run_evaluation.remote(num_samples=num_samples, endpoint=endpoint, model_name=model_name)
 
     elapsed = time.time() - start_time
 

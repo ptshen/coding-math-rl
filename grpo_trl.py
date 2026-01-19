@@ -46,28 +46,89 @@ checkpoints_volume: modal.Volume = modal.Volume.from_name(
 # a model, we use [Modal Sandboxes](https://modal.com/docs/guide/sandbox) to evaluate the code securely.
 
 
-# For each completion from the model and a test case to test the completion, we define a simple reward function.
-# The function returns 1 if there are no errors, and 0 otherwise. You might want to adjust this reward function
-# as the model is unlikely to learn well with this function.
+# For each completion from the model and a test case to test the completion, we define a granular reward function.
+# The reward is composed of:
+# - 0.1 for code that compiles without syntax errors
+# - 0.1 for code that runs without runtime errors (before test cases)
+# - 0.8 * (passed_tests / total_tests) for individual test case passes
+# This gives partial credit and helps the model learn incrementally.
+
+# Reward weights (should sum to 1.0 for max reward of 1.0)
+REWARD_SYNTAX_OK = 0.1  # Code compiles without syntax errors
+REWARD_RUNTIME_OK = 0.1  # Code runs without runtime errors
+REWARD_TESTS_MAX = 0.8  # Maximum reward for passing all tests
 
 
 @app.function()
-def compute_reward(completion: str, testcase: Sequence[str]) -> int:
-    sb, score = None, 0
+def compute_reward(completion: str, testcase: Sequence[str]) -> float:
     sb: modal.Sandbox = modal.Sandbox.create(app=app)
-    code_to_execute: str = get_generated_code_and_test_cases(completion, testcase)
+    code: str = extract_code_from_completion(completion)
+    score: float = 0.0
 
     try:
-        p = sb.exec("python", "-c", code_to_execute, timeout=30)
+        # Step 1: Check for syntax errors (compile check)
+        syntax_check = f"import ast; ast.parse('''{code}''')"
+        p = sb.exec("python", "-c", syntax_check, timeout=10)
         p.wait()
-        return_code = p.returncode
-        if return_code == 0:
-            score = 1
+        if p.returncode != 0:
+            # Syntax error - no reward
+            return score
+        score += REWARD_SYNTAX_OK  # Code compiles!
+
+        # Step 2: Check for runtime errors (execute code without test cases)
+        p = sb.exec("python", "-c", code, timeout=15)
+        p.wait()
+        if p.returncode != 0:
+            # Runtime error during code execution (before tests)
+            # Still give syntax reward, but no runtime or test rewards
+            return score
+        score += REWARD_RUNTIME_OK  # Code runs without errors!
+
+        # Step 3: Run individual test cases and count passes
+        if not testcase:
+            # No test cases, give full test reward
+            score += REWARD_TESTS_MAX
+            return score
+
+        passed_tests = 0
+        for tc in testcase:
+            test_code = f"{code}\n\n{tc}"
+            p = sb.exec("python", "-c", test_code, timeout=10)
+            p.wait()
+            if p.returncode == 0:
+                passed_tests += 1
+
+        # Proportional reward for passing tests
+        test_score = REWARD_TESTS_MAX * (passed_tests / len(testcase))
+        score += test_score
+
     except Exception as e:
-        print(e)
+        print(f"Error computing reward: {e}")
     finally:
         sb.terminate()
-        return score
+
+    return score
+
+
+def extract_code_from_completion(completion: str) -> str:
+    """Extract Python code from model completion."""
+    if "```python" in completion:
+        start_idx = completion.find("```python") + len("```python")
+        end_idx = completion.find("```", start_idx)
+        if end_idx != -1:
+            return completion[start_idx:end_idx].strip()
+        else:
+            return completion[start_idx:].strip()
+    elif "```" in completion:
+        # Generic code block
+        start_idx = completion.find("```") + len("```")
+        end_idx = completion.find("```", start_idx)
+        if end_idx != -1:
+            return completion[start_idx:end_idx].strip()
+        else:
+            return completion[start_idx:].strip()
+    else:
+        return completion.strip()
 
 
 # We write a function that constructs a program from the model completion. This is determined based on the format of the data.
@@ -95,7 +156,7 @@ def get_generated_code_and_test_cases(completion: str, testcase: Sequence[str]) 
 # Custom reward functions must conform to a [specific signature](https://huggingface.co/docs/trl/main/en/grpo_trainer#using-a-custom-reward-function).
 def reward_helper_function(
     completions: Sequence[str], testcases: Sequence[Sequence[str]], **kwargs: object
-) -> Iterable[int]:
+) -> Iterable[float]:
     return compute_reward.starmap(zip(completions, testcases))
 
 
