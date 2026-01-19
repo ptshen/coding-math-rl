@@ -1,0 +1,1611 @@
+{
+  "total_samples": 200,
+  "successful_generations": 200,
+  "generation_rate": 1.0,
+  "pass_at_1": 0.11,
+  "total_tests": 662,
+  "passed_tests": 92,
+  "test_pass_rate": 0.13897280966767372,
+  "sample_results": [
+    {
+      "sample_id": 0,
+      "entry_point": "get_first_non_repeating_char",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 1,
+      "entry_point": "min_ops_to_palindrome",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: '>' not supported between instances of 'NoneType' and 'NoneType'; TypeError: '>' not supported between instances of 'NoneType' and 'NoneType'; TypeError: '>' not supported between instances of 'NoneType' and 'NoneType'"
+    },
+    {
+      "sample_id": 2,
+      "entry_point": "count_Palindrome",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 3,
+      "entry_point": "sum_larger_than_half_max",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 4,
+      "entry_point": "shortest_path_lengths",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: shortest_path_lengths() takes 1 positional argument but 3 were given; TypeError: shortest_path_lengths() takes 1 positional argument but 3 were given; TypeError: shortest_path_lengths() takes 1 positional argument but 3 were given"
+    },
+    {
+      "sample_id": 5,
+      "entry_point": "find_lonely",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 6,
+      "entry_point": "max_identical_chars",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 7,
+      "entry_point": "rearrange_numbers",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 8,
+      "entry_point": "find_smallest_repeated",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 9,
+      "entry_point": "countPalindromePartitions",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "IndexError: string index out of range; IndexError: string index out of range; IndexError: string index out of range"
+    },
+    {
+      "sample_id": 10,
+      "entry_point": "list_anagrams",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'permutations' is not defined; NameError: name 'permutations' is not defined; NameError: name 'permutations' is not defined"
+    },
+    {
+      "sample_id": 11,
+      "entry_point": "unique_pairs_with_diff",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 12,
+      "entry_point": "min_score",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 13,
+      "entry_point": "binary_search",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'binary_search' is not defined; NameError: name 'binary_search' is not defined; NameError: name 'binary_search' is not defined"
+    },
+    {
+      "sample_id": 14,
+      "entry_point": "sum_of_nested_list",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: unsupported operand type(s) for +=: 'int' and 'str'; TypeError: unsupported operand type(s) for +=: 'int' and 'str'; TypeError: unsupported operand type(s) for +=: 'int' and 'str'"
+    },
+    {
+      "sample_id": 15,
+      "entry_point": "binary_string_deletions",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: 'collections.defaultdict' object is not callable; TypeError: 'collections.defaultdict' object is not callable; TypeError: 'collections.defaultdict' object is not callable"
+    },
+    {
+      "sample_id": 16,
+      "entry_point": "string_to_title_case",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 17,
+      "entry_point": "array_intersection",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 18,
+      "entry_point": "repeat_pattern",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 19,
+      "entry_point": "bitwise_sum",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 20,
+      "entry_point": "longestZigzag",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 21,
+      "entry_point": "all_chars_equal",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 22,
+      "entry_point": "count_Palindrome",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 23,
+      "entry_point": "find_target_index",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 24,
+      "entry_point": "long_sub",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 25,
+      "entry_point": "check_unique",
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 26,
+      "entry_point": "is_scientific_notation",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "NameError: name 're' is not defined; NameError: name 're' is not defined; NameError: name 're' is not defined"
+    },
+    {
+      "sample_id": 27,
+      "entry_point": "find_anagram_indices",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 28,
+      "entry_point": "check_repeating_chars",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 29,
+      "entry_point": "decimalToBase26",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 30,
+      "entry_point": "check_perfect",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 31,
+      "entry_point": "valid_triangle_count",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 32,
+      "entry_point": "multi_word_indices",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 33,
+      "entry_point": "max_height",
+      "passed": 1,
+      "total": 4,
+      "pass_rate": 0.25,
+      "error": "NameError: name 'Node' is not defined; NameError: name 'Node' is not defined; NameError: name 'Node' is not defined"
+    },
+    {
+      "sample_id": 34,
+      "entry_point": "sum_Divisors",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 35,
+      "entry_point": "match_x3w",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 36,
+      "entry_point": "maxDistToClosest",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: object of type 'int' has no len(); TypeError: object of type 'int' has no len(); TypeError: object of type 'int' has no len()"
+    },
+    {
+      "sample_id": 37,
+      "entry_point": "sum_two_largest_nums",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 38,
+      "entry_point": "phone_number_combinations",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'itertools' is not defined; NameError: name 'itertools' is not defined; NameError: name 'itertools' is not defined"
+    },
+    {
+      "sample_id": 39,
+      "entry_point": "nearest_prime",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 40,
+      "entry_point": "separate_odd_even",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 41,
+      "entry_point": "is_hex_color_code",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "NameError: name 're' is not defined; NameError: name 're' is not defined; NameError: name 're' is not defined"
+    },
+    {
+      "sample_id": 42,
+      "entry_point": "canBeNonDecreasing",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 43,
+      "entry_point": "coinCount",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'coinCount' is not defined; NameError: name 'coinCount' is not defined; NameError: name 'coinCount' is not defined"
+    },
+    {
+      "sample_id": 44,
+      "entry_point": "find_unique_count",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 45,
+      "entry_point": "sum_tuple_list",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 46,
+      "entry_point": "count_BSTs",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 47,
+      "entry_point": "max_profit_twice",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'max_profit_twice' is not defined; NameError: name 'max_profit_twice' is not defined; NameError: name 'max_profit_twice' is not defined"
+    },
+    {
+      "sample_id": 48,
+      "entry_point": "check_same_values",
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 49,
+      "entry_point": "countChange",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'countChange' is not defined; NameError: name 'countChange' is not defined; NameError: name 'countChange' is not defined"
+    },
+    {
+      "sample_id": 50,
+      "entry_point": "sum_books_price",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "ValueError: too many values to unpack (expected 2); ValueError: too many values to unpack (expected 2); ValueError: too many values to unpack (expected 2)"
+    },
+    {
+      "sample_id": 51,
+      "entry_point": "k_diff_pairs",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 52,
+      "entry_point": "closest_point",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "IndexError: list index out of range; IndexError: list index out of range; IndexError: list index out of range"
+    },
+    {
+      "sample_id": 53,
+      "entry_point": "get_first_digit",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 54,
+      "entry_point": "num_of_parentheses_combinations",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "RecursionError: maximum recursion depth exceeded; RecursionError: maximum recursion depth exceeded; RecursionError: maximum recursion depth exceeded"
+    },
+    {
+      "sample_id": 55,
+      "entry_point": "distinct_elements_count",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 56,
+      "entry_point": "find_uniq",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 57,
+      "entry_point": "reverse_words_in_sentence",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 58,
+      "entry_point": "min_sessions",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "IndexError: list index out of range; IndexError: list index out of range; IndexError: list index out of range"
+    },
+    {
+      "sample_id": 59,
+      "entry_point": "calculate_max_profit",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 60,
+      "entry_point": "longest_unique_subarray",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'longest_unique_subarray' is not defined; NameError: name 'longest_unique_subarray' is not defined; NameError: name 'longest_unique_subarray' is not defined"
+    },
+    {
+      "sample_id": 61,
+      "entry_point": "common_sum",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 62,
+      "entry_point": "find_max_nested",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 63,
+      "entry_point": "fact_zeros",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'math' is not defined; NameError: name 'math' is not defined; NameError: name 'math' is not defined"
+    },
+    {
+      "sample_id": 64,
+      "entry_point": "max_crossing_subarray",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 65,
+      "entry_point": "longest_Palindrome_Subsequence",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 66,
+      "entry_point": "min_steps_alternating",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 67,
+      "entry_point": "lcd",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'math' is not defined; NameError: name 'math' is not defined; NameError: name 'math' is not defined"
+    },
+    {
+      "sample_id": 68,
+      "entry_point": "product_subarray",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 69,
+      "entry_point": "find_target_indexes",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 70,
+      "entry_point": "compress",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 71,
+      "entry_point": "Longest_Common_Subsequence",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 72,
+      "entry_point": "generate_matrix",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 73,
+      "entry_point": "match_string",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 74,
+      "entry_point": "three_largest",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 75,
+      "entry_point": "num_ways_to_sum_consecutive",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 76,
+      "entry_point": "sumRootToLeafNumbers",
+      "passed": 0,
+      "total": 11,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'TreeNode' is not defined; NameError: name 'TreeNode' is not defined; NameError: name 'TreeNode' is not defined"
+    },
+    {
+      "sample_id": 77,
+      "entry_point": "longPalinSubstr",
+      "passed": 2,
+      "total": 3,
+      "pass_rate": 0.6666666666666666,
+      "error": "Assertion failed: "
+    },
+    {
+      "sample_id": 78,
+      "entry_point": "length_of_longest_substring_with_k_distinct_chars",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed"
+    },
+    {
+      "sample_id": 79,
+      "entry_point": "is_valid_time",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 4 failed; Assertion failed: Test case 4 failed; Assertion failed: Test case 4 failed"
+    },
+    {
+      "sample_id": 80,
+      "entry_point": "product_of_tuple",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 81,
+      "entry_point": "even_numbers_sorted",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 82,
+      "entry_point": "moveNegativesToFront",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 83,
+      "entry_point": "count_subarray_with_zero_sum",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 84,
+      "entry_point": "max_triangle_area",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "ValueError: math domain error; ValueError: math domain error; ValueError: math domain error"
+    },
+    {
+      "sample_id": 85,
+      "entry_point": "max_concat_number",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 86,
+      "entry_point": "find_first_repeated_word",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 87,
+      "entry_point": "find_char_frequency",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 88,
+      "entry_point": "check_all_prime",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed"
+    },
+    {
+      "sample_id": 89,
+      "entry_point": "lemonadeChange",
+      "passed": 2,
+      "total": 4,
+      "pass_rate": 0.5,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 90,
+      "entry_point": "distinct_elements",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed; Assertion failed: Test case 3 failed"
+    },
+    {
+      "sample_id": 91,
+      "entry_point": "find_sequences",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: find_sequences() takes 1 positional argument but 2 were given; TypeError: find_sequences() takes 1 positional argument but 2 were given; TypeError: find_sequences() takes 1 positional argument but 2 were given"
+    },
+    {
+      "sample_id": 92,
+      "entry_point": "super_egg_drop",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'ceil' is not defined; NameError: name 'ceil' is not defined; NameError: name 'ceil' is not defined"
+    },
+    {
+      "sample_id": 93,
+      "entry_point": "tictactoe_winner",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 94,
+      "entry_point": "sum_without_plus",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 95,
+      "entry_point": "recursive_power",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 96,
+      "entry_point": "equal_zero_one",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 97,
+      "entry_point": "second_highest",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 98,
+      "entry_point": "find_smallest_k",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'k' is not defined; NameError: name 'k' is not defined; NameError: name 'k' is not defined"
+    },
+    {
+      "sample_id": 99,
+      "entry_point": "reverse_array",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 100,
+      "entry_point": "prime_finder",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'prime_finder' is not defined; NameError: name 'prime_finder' is not defined; NameError: name 'prime_finder' is not defined"
+    },
+    {
+      "sample_id": 101,
+      "entry_point": "unique_intersection",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 102,
+      "entry_point": "find_min_and_2nd_min",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 103,
+      "entry_point": "count_true",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'count_true' is not defined; NameError: name 'count_true' is not defined; NameError: name 'count_true' is not defined"
+    },
+    {
+      "sample_id": 104,
+      "entry_point": "sum_series",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 105,
+      "entry_point": "can_partition_three_subarrays",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 106,
+      "entry_point": "triangle_combinations",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 107,
+      "entry_point": "product_of_three_primes",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'product_of_three_primes' is not defined; NameError: name 'product_of_three_primes' is not defined; NameError: name 'product_of_three_primes' is not defined"
+    },
+    {
+      "sample_id": 108,
+      "entry_point": "min_balanced_substring_length",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 109,
+      "entry_point": "elimination_order",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 110,
+      "entry_point": "longest_string",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 111,
+      "entry_point": "calculate_rainwater",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 112,
+      "entry_point": "calculate_min_coins",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 113,
+      "entry_point": "largest_gap",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 114,
+      "entry_point": "find_fib",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "IndexError: list index out of range; IndexError: list index out of range; IndexError: list index out of range"
+    },
+    {
+      "sample_id": 115,
+      "entry_point": "kClosestValues",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "SyntaxError: expected 'else' after 'if' expression (<string>, line 20); SyntaxError: expected 'else' after 'if' expression (<string>, line 20); SyntaxError: expected 'else' after 'if' expression (<string>, line 20)"
+    },
+    {
+      "sample_id": 116,
+      "entry_point": "can_make_sum",
+      "passed": 1,
+      "total": 4,
+      "pass_rate": 0.25,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 117,
+      "entry_point": "decimal_to_Binary",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 118,
+      "entry_point": "print_parentheses",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'combinations' is not defined; NameError: name 'combinations' is not defined; NameError: name 'combinations' is not defined"
+    },
+    {
+      "sample_id": 119,
+      "entry_point": "checkSubarraySum",
+      "passed": 1,
+      "total": 3,
+      "pass_rate": 0.3333333333333333,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 120,
+      "entry_point": "find_repeating_unit",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 121,
+      "entry_point": "valid_identifier",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 4 failed; Assertion failed: Test case 4 failed; Assertion failed: Test case 4 failed"
+    },
+    {
+      "sample_id": 122,
+      "entry_point": "can_Segment",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'can_Segment' is not defined; NameError: name 'can_Segment' is not defined; NameError: name 'can_Segment' is not defined"
+    },
+    {
+      "sample_id": 123,
+      "entry_point": "LCS",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 124,
+      "entry_point": "max_xor_subarray",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 125,
+      "entry_point": "find_harmonious",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 126,
+      "entry_point": "min_swaps_couples",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 127,
+      "entry_point": "find_most_occuring_char",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 128,
+      "entry_point": "optimal_compression",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 129,
+      "entry_point": "count_pairs_sum_to_target",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'count_pairs_sum_to_target' is not defined; NameError: name 'count_pairs_sum_to_target' is not defined; NameError: name 'count_pairs_sum_to_target' is not defined"
+    },
+    {
+      "sample_id": 130,
+      "entry_point": "smallestDifference",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 131,
+      "entry_point": "jump",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 132,
+      "entry_point": "alphabetic_count",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 133,
+      "entry_point": "password_validation",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 134,
+      "entry_point": "count_string",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: expected string or bytes-like object, got 'list'; TypeError: expected string or bytes-like object, got 'list'; TypeError: expected string or bytes-like object, got 'list'"
+    },
+    {
+      "sample_id": 135,
+      "entry_point": "longest_palindromic",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 136,
+      "entry_point": "triangle_count",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 137,
+      "entry_point": "find_original_array",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Timeout; Timeout; Timeout"
+    },
+    {
+      "sample_id": 138,
+      "entry_point": "find_mirror_palindrome",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Timeout; Timeout; Assertion failed: "
+    },
+    {
+      "sample_id": 139,
+      "entry_point": "len_of_longest_substring",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 140,
+      "entry_point": "highest_frequency",
+      "passed": 2,
+      "total": 3,
+      "pass_rate": 0.6666666666666666,
+      "error": "Assertion failed: "
+    },
+    {
+      "sample_id": 141,
+      "entry_point": "max_sum_of_two_non_overlapping_subarrays",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 142,
+      "entry_point": "shift_encrypt",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 143,
+      "entry_point": "max_palindromic_subseq",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'max_palindromic_subseq' is not defined; NameError: name 'max_palindromic_subseq' is not defined; NameError: name 'max_palindromic_subseq' is not defined"
+    },
+    {
+      "sample_id": 144,
+      "entry_point": "largest_Odd_Number",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: bad operand type for abs(): 'str'; TypeError: bad operand type for abs(): 'str'; TypeError: bad operand type for abs(): 'str'"
+    },
+    {
+      "sample_id": 145,
+      "entry_point": "find_Longest_Substring_Without_Repeat",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 146,
+      "entry_point": "remove_k_digits",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 147,
+      "entry_point": "pascal_row",
+      "passed": 0,
+      "total": 6,
+      "pass_rate": 0.0,
+      "error": "IndexError: list index out of range; IndexError: list index out of range; IndexError: list index out of range"
+    },
+    {
+      "sample_id": 148,
+      "entry_point": "check_url",
+      "passed": 2,
+      "total": 4,
+      "pass_rate": 0.5,
+      "error": "Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 149,
+      "entry_point": "count_arithmetic_slices",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: '>' not supported between instances of 'int' and 'NoneType'; TypeError: '>' not supported between instances of 'int' and 'NoneType'; TypeError: '>' not supported between instances of 'int' and 'NoneType'"
+    },
+    {
+      "sample_id": 150,
+      "entry_point": "sum_odd_at_even_index",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 151,
+      "entry_point": "frequency_num",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 152,
+      "entry_point": "pivotIndex",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 153,
+      "entry_point": "filter_strings",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'target' is not defined; NameError: name 'target' is not defined; NameError: name 'target' is not defined"
+    },
+    {
+      "sample_id": 154,
+      "entry_point": "partition",
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "error": "RecursionError: maximum recursion depth exceeded; RecursionError: maximum recursion depth exceeded; RecursionError: maximum recursion depth exceeded"
+    },
+    {
+      "sample_id": 155,
+      "entry_point": "second_largest_num",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 156,
+      "entry_point": "minimum_operations",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'minimum_operations' is not defined; NameError: name 'minimum_operations' is not defined; NameError: name 'minimum_operations' is not defined"
+    },
+    {
+      "sample_id": 157,
+      "entry_point": "reverse_strings_or_keep_palindromes",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 158,
+      "entry_point": "num_subarray_product_less_than_k",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'num_subarray_product_less_than_k' is not defined; NameError: name 'num_subarray_product_less_than_k' is not defined; NameError: name 'num_subarray_product_less_than_k' is not defined"
+    },
+    {
+      "sample_id": 159,
+      "entry_point": "abs_and_sort",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 160,
+      "entry_point": "find_middle_node",
+      "passed": 5,
+      "total": 7,
+      "pass_rate": 0.7142857142857143,
+      "error": "TypeError: find_middle_node() takes 1 positional argument but 5 were given; TypeError: find_middle_node() takes 1 positional argument but 6 were given"
+    },
+    {
+      "sample_id": 161,
+      "entry_point": "count_email_domains",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 162,
+      "entry_point": "product_using_recursion",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 163,
+      "entry_point": "count_distinct_integers",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 164,
+      "entry_point": "find_mean",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 165,
+      "entry_point": "is_Fibonacci",
+      "passed": 2,
+      "total": 3,
+      "pass_rate": 0.6666666666666666,
+      "error": "Assertion failed: "
+    },
+    {
+      "sample_id": 166,
+      "entry_point": "find_error_nums",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 167,
+      "entry_point": "find_max_even_vowels",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "UnboundLocalError: cannot access local variable 'j' where it is not associated with a value; UnboundLocalError: cannot access local variable 'j' where it is not associated with a value; UnboundLocalError: cannot access local variable 'j' where it is not associated with a value"
+    },
+    {
+      "sample_id": 168,
+      "entry_point": "validate_stack_sequences",
+      "passed": 0,
+      "total": 7,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 169,
+      "entry_point": "numWays",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'numWays' is not defined; NameError: name 'numWays' is not defined; NameError: name 'numWays' is not defined"
+    },
+    {
+      "sample_id": 170,
+      "entry_point": "non_repeating_elements",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 171,
+      "entry_point": "min_subset_sum_diff",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 172,
+      "entry_point": "py_check",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 173,
+      "entry_point": "max_sum_equal_digit_sum",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 174,
+      "entry_point": "smallest_sum",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 175,
+      "entry_point": "is_same_after_reversals",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 176,
+      "entry_point": "canRepresentBST",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 177,
+      "entry_point": "count_arithmetic",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 178,
+      "entry_point": "count_stairs",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test failed for input 5. Expected 6, got 16; Assertion failed: Test failed for input 5. Expected 6, got 16; Assertion failed: Test failed for input 5. Expected 6, got 16"
+    },
+    {
+      "sample_id": 179,
+      "entry_point": "count_knight_moves",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 180,
+      "entry_point": "find_first_repeating",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 181,
+      "entry_point": "largest_square_of_ones",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 182,
+      "entry_point": "find_max_repeated_subarray",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 183,
+      "entry_point": "next_largest_number",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 184,
+      "entry_point": "calculate_combinations",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 185,
+      "entry_point": "find_unique_intersection",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 186,
+      "entry_point": "remove_adjacent_duplicates",
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 187,
+      "entry_point": "get_largest_palindrome",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 188,
+      "entry_point": "find_distinct_substrings",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 189,
+      "entry_point": "max_Profit",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "NameError: name 'max_Profit' is not defined; NameError: name 'max_Profit' is not defined; NameError: name 'max_Profit' is not defined"
+    },
+    {
+      "sample_id": 190,
+      "entry_point": "check_intervals",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 191,
+      "entry_point": "valid_triangle",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "TypeError: valid_triangle() missing 2 required positional arguments: 'b' and 'c'; TypeError: valid_triangle() missing 2 required positional arguments: 'b' and 'c'; TypeError: valid_triangle() missing 2 required positional arguments: 'b' and 'c'"
+    },
+    {
+      "sample_id": 192,
+      "entry_point": "can_be_sorted_by_swapping",
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed; Assertion failed: Test case 2 failed"
+    },
+    {
+      "sample_id": 193,
+      "entry_point": "merge_sort_strings",
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "error": null
+    },
+    {
+      "sample_id": 194,
+      "entry_point": "decimal_to_roman",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: ; Assertion failed: ; Assertion failed: "
+    },
+    {
+      "sample_id": 195,
+      "entry_point": "primes_selector",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 196,
+      "entry_point": "string_ends_with",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 197,
+      "entry_point": "product_excluding_self",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 198,
+      "entry_point": "max_power",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    },
+    {
+      "sample_id": 199,
+      "entry_point": "max_unique_subsequence",
+      "passed": 0,
+      "total": 3,
+      "pass_rate": 0.0,
+      "error": "Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed; Assertion failed: Test case 1 failed"
+    }
+  ]
+}
